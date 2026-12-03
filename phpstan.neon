@@ -1,0 +1,22 @@
+# phpstan.neon
+includes:
+    - vendor/phpstan/phpstan/phpstan.neon
+
+parameters:
+    level: 8
+    paths:
+        - api
+    excludePaths:
+        - api/config/*
+        - api/routes/*
+        - vendor/*
+    ignoreErrors:
+        - '#Access to an undefined property.*#' # For dynamic models
+        - '#Variable\$.*might not be defined.#'
+    checkMissingIterableValueType: false
+    treatPhpDocTypesAsCertain: true
+    phpVersion: 80300
+
+    # Custom Rules (if you write extensions)
+    # extensions:
+    #    - extension.neon
