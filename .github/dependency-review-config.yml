@@ -1,0 +1,37 @@
+# .github/dependency-review-config.yml
+# Configuration for actions/dependency-review-action
+
+# 1. Ignore specific vulnerabilities (use sparingly, add comment why)
+# Example:
+# ignore-vulnerabilities:
+#   - GHSA-xxxx-xxxx-xxxx  # Reason: False positive in dev dependency only
+
+# 2. Fail on licenses you don't allow
+fail-on-licenses:
+  - GPL-3.0-only
+  - AGPL-3.0-only
+  - SSPL-1.0
+  - Elastic-2.0
+  - BSL-1.0
+
+# 3. Allow licenses (explicit allowlist for MIT/BSD/Apache)
+allow-licenses:
+  - MIT
+  - BSD-2-Clause
+  - BSD-3-Clause
+  - Apache-2.0
+  - ISC
+  - CC0-1.0
+  - Unlicense
+  - PHP-3.01
+  - LGPL-2.1-only
+  - LGPL-3.0-only
+
+# 4. Scope configuration
+# Only check production dependencies (ignore devDependencies for license checks)
+# Note: Security vulnerabilities still checked in dev deps.
+config:
+  ignore-dev-dependencies: false
+  fail-on-scopes:
+    - runtime
+    - production
