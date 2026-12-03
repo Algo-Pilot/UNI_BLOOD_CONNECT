@@ -1,0 +1,48 @@
+// .vscode/extensions.json
+{
+  "recommendations": [
+    // --- Core PHP ---
+    "bmewburn.vscode-intelephense-client",      // Best PHP IntelliSense (Enable "Stubs" in settings)
+    "junstyle.php-cs-fixer",                    // PHP CS Fixer Formatter (On Save)
+    "phpro.phpstan",                            // PHPStan Static Analysis UI
+
+    // --- Core JS/TS/CSS ---
+    "esbenp.prettier-vscode",                   // Prettier Formatter (Default)
+    "dbaeumer.vscode-eslint",                   // ESLint Integration
+    "bradlc.vscode-tailwindcss",                // Tailwind CSS IntelliSense & Hover
+    "stylelint.vscode-stylelint",               // Stylelint for CSS/SCSS
+
+    // --- Git & GitHub ---
+    "github.vscode-pull-request-github",        // PR Review in Editor
+    "mhutchie.git-graph",                       // Visual Git Graph
+    "eamodio.gitlens",                          // Git Blame/History Inline
+
+    // --- Docker & DevOps ---
+    "ms-azuretools.vscode-docker",              // Docker Syntax, Build, Run
+    "redhat.vscode-yaml",                       // YAML + GitHub Actions Schema Validation
+
+    // --- Database ---
+    "mtxr.sqltools",                            // SQL Client
+    "mtxr.sqltools-driver-mysql",               // MySQL Driver for SQLTools
+
+    // --- Utilities ---
+    "usernamehw.errorlens",                     // Inline Diagnostics (Errors/Warnings on line)
+    "streetsidesoftware.code-spell-checker",    // Spell Check (Code/Comments/Strings)
+    "gruntfuggly.todo-tree",                    // TODO/FIXME Tree View
+    "ms-vsliveshare.vsliveshare",               // Live Pair Programming
+    "oderwat.indent-rainbow",                   // Indentation Colors
+    "aaron-bond.better-comments",               // Colored Comments (!, ?, *, TODO)
+
+    // --- Testing ---
+    "ortona.playwright-test",                   // Playwright Test Runner UI
+    "hbenl.vscode-playwright",                  // Playwright Recording/Selector
+    
+    // --- Markdown / Docs ---
+    "yzhang.markdown-all-in-one",               // Markdown Preview, TOC, Shortcuts
+    "davidanson.vscode-markdownlint"            // Markdown Linting
+  ],
+  "unwantedRecommendations": [
+    "felixfbecker.php-debug", // Use Xdebug via Docker/CLI instead
+    "mehedidracula.php-namespace-resolver" // Intelephense handles this
+  ]
+}
